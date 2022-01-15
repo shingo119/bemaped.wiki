@@ -1,5 +1,6 @@
 Welcome to the bemaped wiki!<br>
 参考リンク<br>
 [ファイル保管用のOneDriveフォルダ](https://1drv.ms/u/s!AorhHX5mchV5uDiFB39H-JFm71UP?e=zeKfPE)<br>
+[Trello](https://trello.com/b/P15jiwrf/bemapedデプロイまでの道のり)<br>
 [デプロイまでの期限](https://katoshinn.sakura.ne.jp/DeployCountDown/countdown.html)<br>
 [ZOOM（基本Discordで打合せするのであまり使わない）](https://us04web.zoom.us/j/8837256583?pwd=SS9QNU83cEVPMGtuUHZhZUowVnRuZz09)<br>
