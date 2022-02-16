@@ -1,6 +1,6 @@
-#Welcome to the bemaped wiki!
+# Welcome to the bemaped wiki!
 
-##参考リンク
+## 参考リンク
 
 - [ファイル保管用のOneDriveフォルダ](https://1drv.ms/u/s!AorhHX5mchV5gowiyhumbxdFVJW-Ng?e=TVqmp0)
 - [Trello](https://trello.com/b/P15jiwrf/bemapedデプロイまでの道のり)
