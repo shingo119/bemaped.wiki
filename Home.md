@@ -9,4 +9,5 @@
 - [ZOOM（基本Discordで打合せするのであまり使わない）](https://us04web.zoom.us/j/8837256583?pwd=SS9QNU83cEVPMGtuUHZhZUowVnRuZz09)
 - [アンケート](https://docs.google.com/forms/d/1sFE1jPd6wQUCSakE6d-dM8VFNHDRUK4-nAso1eKU2W0/edit)
 - [アルファ版](http://bemaped.sakura.ne.jp/bemaped/index.php)
+- [LP](https://bemaped.sakura.ne.jp/bemaped_LP/)
 
