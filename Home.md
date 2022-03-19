@@ -10,4 +10,5 @@
 - [アンケート](https://docs.google.com/forms/d/1sFE1jPd6wQUCSakE6d-dM8VFNHDRUK4-nAso1eKU2W0/edit)
 - [アルファ版](http://bemaped.sakura.ne.jp/bemaped/index.php)
 - [LP](https://bemaped.sakura.ne.jp/bemaped_LP/)
+- [figma](https://www.figma.com/file/atbFfp6yxLPNnHJ0S9tIE3/bemaped-team-library?node-id=0%3A1)
 
